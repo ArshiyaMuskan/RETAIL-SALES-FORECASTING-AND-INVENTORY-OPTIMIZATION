@@ -126,11 +126,15 @@ cd RETAILS-FORECASTING-AND-INVENTORY-OPTIMIZATION-SYSTEM
 
 =======
 ## ⚙️ Installation
+<<<<<<< HEAD
 
 ```bash
 git clone https://github.com/your-username/RETAILS-FORECASTING-AND-INVENTORY-OPTIMIZATION-SYSTEM.git
 cd RETAILS-FORECASTING-AND-INVENTORY-OPTIMIZATION-SYSTEM
 >>>>>>> 81f2210 (final project upload with README)
+=======
+git clone https://github.com/ArshiyaMuskan/RETAILS-FORECASTING-AND-INVENTORY-OPTIMIZATION-SYSTEM.git
+>>>>>>> 8251b44 (updated repo link)
 pip install -r requirements.txt
 ```
 
