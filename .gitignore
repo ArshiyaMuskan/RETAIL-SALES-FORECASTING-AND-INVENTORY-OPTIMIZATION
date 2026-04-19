@@ -1,3 +1,4 @@
+
 # Virtual environment
 venv/
 env/
@@ -20,9 +21,6 @@ Thumbs.db
 # Logs
 *.log
 
-# Data files (optional - if large)
-# *.csv
-
-# Model files (optional)
-# *.pkl
-# *.joblib
+venv/
+__pycache__/
+*.pyc

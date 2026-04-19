@@ -1,3 +1,4 @@
+
 # 📊 Retail Sales Forecasting and Inventory Optimization System
 
 ## 🚀 Overview
@@ -123,4 +124,3 @@ This project is licensed under the MIT License.
 
 **Arshiya Muskan**
 
----
